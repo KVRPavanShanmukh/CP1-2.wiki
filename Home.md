@@ -1,4 +1,4 @@
-# CHAIN55 — Project Wiki
+# CHAIN55 — Wiki
 
 **CHAIN55** is a web-based blockchain simulation and learning platform. It lets users configure agent-based blockchain networks, select consensus mechanisms, observe simulation activity, and inspect metrics such as block production, network propagation, forks, and agreement between nodes.
 
